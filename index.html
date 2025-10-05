@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsh Makhija | Personal Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles to complement Tailwind CSS */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa; /* Light grey background */
+            color: #343a40; /* Dark grey text */
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        /* Custom accent color */
+        .accent-color {
+            color: #007bff; /* Professional blue */
+        }
+        .bg-accent {
+            background-color: #007bff;
+        }
+        /* Card styling with hover effect */
+        .card {
+            background-color: #ffffff;
+            border-radius: 0.75rem; /* 12px */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.1);
+        }
+        /* Header shadow */
+        header {
+            box-shadow: 0 2px 4px 0 rgba(0,0,0,0.1);
+        }
+        /* Smooth scrolling for navigation links */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Section title underline */
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: #007bff;
+            margin-top: 0.5rem;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation Bar -->
+    <header id="header" class="bg-white sticky top-0 z-50">
+        <nav class="container p-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold accent-color">Harsh Makhija</h1>
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="#about" class="text-gray-600 hover:text-blue-500 font-medium">About</a></li>
+                <li><a href="#experience" class="text-gray-600 hover:text-blue-500 font-medium">Experience</a></li>
+                <li><a href="#skills" class="text-gray-600 hover:text-blue-500 font-medium">Skills</a></li>
+                <li><a href="#education" class="text-gray-600 hover:text-blue-500 font-medium">Education</a></li>
+                <li><a href="#contact" class="text-gray-600 hover:text-blue-500 font-medium">Contact</a></li>
+            </ul>
+            <div class="md:hidden">
+                <!-- Mobile menu button can be added here if needed -->
+            </div>
+        </nav>
+    </header>
+
+    <main class="container p-4 md:p-8">
+
+        <!-- About / Hero Section -->
+        <section id="about" class="text-center py-20">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800">Harsh Makhija</h2>
+                <p class="mt-4 text-xl text-gray-600">BBA Student at IIMB & Project Intern</p>
+                <p class="mt-6 text-lg text-gray-700 leading-relaxed">
+                    A dedicated and forward-thinking student with a strong passion for <span class="accent-color font-semibold">educational ventures</span>. Eager to apply academic knowledge and professional experience to create impactful solutions in the education sector.
+                </p>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-16">
+            <h3 class="text-3xl font-bold text-center mb-12 section-title inline-block">Professional Experience</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Experience Card 1 -->
+                <div class="card p-6">
+                    <h4 class="text-xl font-semibold accent-color">Project Intern</h4>
+                    <p class="text-md font-medium text-gray-700 mt-1">Indian Institute of Management Bangalore (IIMB)</p>
+                    <p class="mt-4 text-gray-600">Engaged in project-based work, contributing to key research and development initiatives. Collaborated with teams to analyze data, prepare reports, and support strategic objectives within a leading academic institution.</p>
+                </div>
+                <!-- Experience Card 2 -->
+                <div class="card p-6">
+                    <h4 class="text-xl font-semibold accent-color">Non-Executive Director</h4>
+                    <p class="text-md font-medium text-gray-700 mt-1">Aham Aatm Deepah Association</p>
+                    <p class="mt-4 text-gray-600">Provide strategic oversight and guidance to the organization. Focus on governance and long-term planning to help steer the association towards its mission, particularly in the realm of educational outreach.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Languages Section -->
+        <section id="skills" class="py-16 bg-white rounded-xl shadow-md -mx-4 px-4 md:-mx-8 md:px-8">
+            <h3 class="text-3xl font-bold text-center mb-12 section-title inline-block">Skills & Languages</h3>
+            <div class="max-w-4xl mx-auto">
+                <!-- Skills -->
+                <h4 class="text-2xl font-semibold text-gray-800 mb-6 text-center">Key Skills</h4>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                    <div class="card p-4">
+                        <p class="font-semibold text-gray-700">Strategic Planning</p>
+                    </div>
+                    <div class="card p-4">
+                        <p class="font-semibold text-gray-700">Project Management</p>
+                    </div>
+                    <div class="card p-4">
+                        <p class="font-semibold text-gray-700">Public Speaking</p>
+                    </div>
+                    <div class="card p-4">
+                        <p class="font-semibold text-gray-700">Digital Marketing</p>
+                    </div>
+                </div>
+                <!-- Languages -->
+                <h4 class="text-2xl font-semibold text-gray-800 mt-12 mb-6 text-center">Languages</h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="card p-6 text-center">
+                        <h5 class="text-xl font-semibold accent-color">English</h5>
+                        <p class="text-lg text-gray-600 mt-2">Fluent</p>
+                    </div>
+                    <div class="card p-6 text-center">
+                        <h5 class="text-xl font-semibold accent-color">Hindi</h5>
+                        <p class="text-lg text-gray-600 mt-2">Fluent</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-16">
+            <h3 class="text-3xl font-bold text-center mb-12 section-title inline-block">Education & Qualifications</h3>
+            <div class="space-y-8">
+                <!-- Education Item 1 -->
+                <div class="card p-6">
+                    <h4 class="text-xl font-semibold accent-color">Bachelor of Business Administration (BBA DBE)</h4>
+                    <p class="text-md font-medium text-gray-700 mt-1">Indian Institute of Management Bangalore (IIMB)</p>
+                    <p class="mt-2 text-gray-600">Currently pursuing a comprehensive degree in business administration, focusing on digital business and entrepreneurship.</p>
+                </div>
+                <!-- Education Item 2 -->
+                <div class="card p-6">
+                    <h4 class="text-xl font-semibold accent-color">Diploma in Advertising Media, Event & PR</h4>
+                    <p class="text-md font-medium text-gray-700 mt-1">NAEMD - National Academy of Event Management & Development</p>
+                    <p class="mt-2 text-gray-600">Gained specialized skills in media planning, event execution, and public relations, providing a strong foundation in marketing and communications.</p>
+                </div>
+                <!-- Education Item 3 & 4 -->
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="card p-6 text-center">
+                        <h4 class="text-lg font-semibold accent-color">Class XII</h4>
+                        <p class="text-2xl font-bold mt-2">67.80%</p>
+                    </div>
+                    <div class="card p-6 text-center">
+                        <h4 class="text-lg font-semibold accent-color">Class X</h4>
+                        <p class="text-2xl font-bold mt-2">84.33%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 text-center">
+             <div class="max-w-2xl mx-auto">
+                <h3 class="text-3xl font-bold section-title inline-block">Get In Touch</h3>
+                <p class="mt-6 text-lg text-gray-700">
+                    I'm always open to discussing new projects, creative ideas, or opportunities to be part of an educational venture.
+                </p>
+                <div class="mt-8 flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="mailto:harsh.makhija24@iimb.ac.in" class="inline-flex items-center justify-center bg-accent text-white font-bold py-3 px-6 rounded-full hover:bg-blue-600 transition-colors duration-300 w-full sm:w-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                        </svg>
+                        Email Me
+                    </a>
+                    <a href="https://linkedin.com/in/harshmakhija24" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-gray-700 text-white font-bold py-3 px-6 rounded-full hover:bg-gray-600 transition-colors duration-300 w-full sm:w-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                        LinkedIn
+                    </a>
+                </div>
+             </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center py-6">
+        <div class="container mx-auto">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="mailto:harsh.makhija24@iimb.ac.in" class="text-gray-400 hover:text-white transition-colors" aria-label="Email">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                </a>
+                <a href="https://linkedin.com/in/harshmakhija24" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+            </div>
+            <p>&copy; 2025 Harsh Makhija. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
